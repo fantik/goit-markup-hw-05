@@ -98,7 +98,7 @@
   padding-left: 38px;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   color: var(--slate);
   background-color: transparent;
   border: 1px solid rgb(46 47 66 / 40%);
@@ -131,8 +131,8 @@
   margin-bottom: 16px;
   padding: 12px 16px;
   font-family: inherit;
-  font-size: 16px;
-  line-height: 1.5;
+  font-size: 12px;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: var(--slate);
   background-color: transparent;
